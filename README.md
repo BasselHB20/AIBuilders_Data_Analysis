@@ -98,7 +98,7 @@ Install any listed dependencies:
 ```bash
 pip install -r requirements.txt
 ```
-## Running the Assignment
+Running the Assignment
 ```bash
 python Module_Assignment_Hotel_Bookings.py
 
