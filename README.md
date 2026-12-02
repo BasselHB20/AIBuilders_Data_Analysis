@@ -1,4 +1,3 @@
-git remote add origin https://github.com/BasselHB20/AIBuilders_Data_Analysis.git
 
 # Data Analysis Assignment
 
@@ -54,7 +53,7 @@ Before analysis, the raw dataset was cleaned and prepared into df_clean:
   * Strong positive correlations appear between **`total_guests`** and **`adults`** (and a moderate positive link with **`children`**), as expected by definition.
   * **`stays_in_weekend_nights`** and **`stays_in_week_nights`** show a moderate positive relationship, pointing to multi-night stays spanning both weekdays and weekends.
   * **`lead_time`** shows a slight positive association with **`is_canceled`**, suggesting that bookings made further in advance carry a  higher chance of cancellation.
-  
+
 - Top Expensive Bookings: Sorted bookings by adr in descending order to examine the top 10 highest daily rates by hotel and arrival month.
 
 - Hotel Comparison (groupby): Compared average adr and cancellation rates (is_canceled) between City Hotel and Resort Hotel.
