@@ -100,6 +100,6 @@ pip install -r requirements.txt
 ```
 Running the Assignment
 ```bash
-python Module_Assignment_Hotel_Bookings.py
+python Module_Assignment_Hotel_Bookings.ipynb
 
 
